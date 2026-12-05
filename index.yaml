@@ -2,6 +2,14 @@ apiVersion: v1
 entries:
   meet:
   - apiVersion: v2
+    created: "2026-12-05T15:07:47.343544601Z"
+    digest: aae69d47a09bf7ca05f1d1c0dda2b3e475eef000df1ca014106c70e81f86a70f
+    name: meet
+    type: application
+    urls:
+    - https://trummerschlunk.github.io/lasuitemeet/meet-0.0.29.tgz
+    version: 0.0.29
+  - apiVersion: v2
     created: "2025-11-12T13:38:34.67890105Z"
     digest: 75d3963d2806eafa53aeb41d2dc8802db7b6d81e965206e7bb15cef1e0d8091f
     name: meet
@@ -137,4 +145,4 @@ entries:
     urls:
     - https://suitenumerique.github.io/meet/meet-0.0.1.tgz
     version: 0.0.1
-generated: "2025-11-12T13:38:34.677168216Z"
+generated: "2026-12-05T15:07:47.341230544Z"
